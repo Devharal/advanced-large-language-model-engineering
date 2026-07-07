@@ -733,7 +733,7 @@ def main():
 
     model = MiniModel(cfg).to(device=device, dtype=cfg.dtype)
     model.eval()
-
+#dev
     # ── Part A: Arithmetic Intensity Analysis (no GPU needed) ─────────────────
     print("\n[Part A] Arithmetic Intensity Analysis")
     ai_data = compute_ai_sweep(cfg)
