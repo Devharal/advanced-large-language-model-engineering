@@ -6,7 +6,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green)]()
 
 A personally designed, self-study curriculum for building deep, implementation-level
-mastery of modern LLM engineering — from transformer internals to multi-agent,
+mastery of modern LLM engineering - from transformer internals to multi-agent,
 multimodal, and safety-critical production systems.
 
 This repository is the **single source of truth** for the course: structured notes,
@@ -114,7 +114,7 @@ patterns of the modern Transformer backbone.
 | 2 — Positional Encoding & Normalization | RoPE (+ YaRN), Pre-LN vs Post-LN, RMSNorm, SwiGLU |
 | 3 — KV Cache & Long-Context Systems | KV cache memory layout, H2O / StreamingLLM eviction, Sliding Window Attention |
 
-**Core Engineering Project:** Custom Transformer Block from Scratch — GQA + RoPE +
+**Core Engineering Project:** Custom Transformer Block from Scratch - GQA + RoPE +
 RMSNorm + SwiGLU + causal mask; FlashAttention-2 vs naive attention profiling; KV cache
 generation loop; Pre-LN vs Post-LN gradient stability study.
 
