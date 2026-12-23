@@ -385,6 +385,6 @@ Neo4j + GraphRAG in Module 4).
 
 ## License
 
-MIT — for personal study material. Cited papers, courses, and external repositories
+MIT - for personal study material. Cited papers, courses, and external repositories
 retain their own licenses; this repo only contains original notes, code, and
 configuration.
