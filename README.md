@@ -130,13 +130,13 @@ and sequence generation bottlenecks.
 | 2 — Sampling & Decoding Algorithms | Temperature, top-k, top-p, min-p, repetition penalty, speculative decoding (Medusa, EAGLE) |
 | 3 — Generation Failure Modes | Prefill/decode phases, repetition loops, semantic collapse, KV cache OOM |
 
-**Core Engineering Project:** Speculative Decoding Engine — full configurable sampler
+**Core Engineering Project:** Speculative Decoding Engine - full configurable sampler
 pipeline; speculative decoding with 7B verifier + 1B draft; acceptance rate vs draft
 length; n-gram repetition loop detector.
 
 ---
 
-### Module 3 — Advanced Fine-Tuning and Alignment Paradigms
+### Module 3 - Advanced Fine-Tuning and Alignment Paradigms
 **Goal:** Design and execute data-packed, parameter-efficient fine-tuning pipelines
 and mathematically grounded alignment routines.
 
